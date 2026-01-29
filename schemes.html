@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>योजना</title>
+</head>
+<body>
+  
+  <style>
+    /* General Styles */
+    body {
+      font-family: Arial, sans-serif; /* Fallback; use a Marathi-friendly font like 'Noto Sans Devanagari' if available */
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header Styles (Same as main page) */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px;
+      background-color: #ffffff;
+      border-bottom: 2px solid #007bff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .header img {
+      max-width: 150px;
+      height: auto;
+    }
+    .title {
+      font-size: 24px;
+      font-weight: bold;
+      text-align: center;
+      flex-grow: 1;
+      color: #007bff;
+    }
+
+    /* Main Content Styles */
+    .content {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .content h1 {
+      text-align: center;
+      color: #e90707;
+      margin-bottom: 20px;
+    }
+    .content p {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 16px;
+    }
+
+    /* Scheme Cards */
+    .schemes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .scheme-card {
+      background-color: #f9f9f9;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 20px;
+      width: 300px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .scheme-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    .scheme-card h2 {
+      color: #e26d6d;
+      margin-bottom: 10px;
+    }
+    .scheme-card p {
+      margin-bottom: 15px;
+    }
+    .scheme-card button {
+      padding: 10px 15px;
+      background-color: #c62929;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    .scheme-card button:hover {
+      background-color: #696b6d;
+    }
+
+    /* Footer Styles (Same as main page) */
+    .footer {
+      text-align: center;
+      padding: 10px;
+      background-color: #ffffff;
+      border-top: 2px solid #507dad;
+      margin-top: 20px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .header {
+        flex-direction: column;
+        text-align: center;
+      }
+      .header img {
+        max-width: 120px;
+      }
+      .title {
+        font-size: 20px;
+        margin: 10px 0;
+      }
+      .content {
+        margin: 10px;
+        padding: 15px;
+      }
+      .schemes {
+        flex-direction: column;
+        align-items: center;
+      }
+      .scheme-card {
+        width: 100%;
+        max-width: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Main Content -->
+  <main class="content">
+    <h1>योजना</h1>
+    <p>खामगांव नगर परिषदेच्या विविध योजना येथे पाहा. या योजना नागरिकांच्या कल्याणासाठी आहेत.</p>
+    
+    <div class="schemes">
+      <!-- Scheme 1 -->
+      <div class="scheme-card">
+        <h2>स्वच्छ पाणी पुरवठा योजना</h2>
+        <p>या योजनेअंतर्गत शहरात स्वच्छ पाणी पुरवठा वाढवला जातो. लाभार्थी: सर्व नागरिक. आवश्यक कागदपत्रे: आधार कार्ड आणि घरपट्टी.</p>
+        <button onclick="alert('अधिक माहितीसाठी संपर्क करा: contact@khargone.gov.in')">अधिक जाणून घ्या</button>
+      </div>
+      
+      <!-- Scheme 2 -->
+      <div class="scheme-card">
+        <h2>रस्ता विकास योजना</h2>
+        <p>नवीन रस्ते बांधणे आणि जुन्या रस्त्यांची दुरुस्ती. लाभार्थी: स्थानिक रहिवासी. अर्ज करण्यासाठी नगर परिषद कार्यालय भेट द्या.</p>
+        <button onclick="alert('अधिक माहितीसाठी संपर्क करा: contact@khargone.gov.in')">अधिक जाणून घ्या</button>
+      </div>
+      
+      <!-- Scheme 3 -->
+      <div class="scheme-card">
+        <h2>स्वच्छता आणि कचरा व्यवस्थापन योजना</h2>
+        <p>कचरा संकलन आणि स्वच्छता सेवा. लाभार्थी: घरगुती आणि व्यावसायिक. सहभागासाठी नोंदणी करा.</p>
+        <button onclick="alert('अधिक माहितीसाठी संपर्क करा: contact@khargone.gov.in')">अधिक जाणून घ्या</button>
+      </div>
+      
+      <!-- Scheme 4 -->
+      <div class="scheme-card">
+        <h2>घरकुल विकास योजना</h2>
+        <p>कमी उत्पन्न गटासाठी घरकुल मदत. लाभार्थी: आर्थिकदृष्ट्या दुर्बल कुटुंबे. अर्ज ऑनलाइन किंवा ऑफलाइन करा.</p>
+        <button onclick="alert('अधिक माहितीसाठी संपर्क करा: contact@khargone.gov.in')">अधिक जाणून घ्या</button>
+      </div>
+     
+    </div>
+  </main>
+  <main class="content"><a href="index.html">मुख्य पृष्ठावर परत जा</a></main>
+
+</body>
+</html>
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>मागणी पृष्ठ </title>
+  <style>
+    /* General Styles */
+    body {
+      font-family: Arial, sans-serif; /* Fallback; use a Marathi-friendly font like 'Noto Sans Devanagari' if available */
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header Styles (Same as main page) */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px;
+      background-color: #ffffff;
+      border-bottom: 2px solid #007bff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .header img {
+      max-width: 150px;
+      height: auto;
+    }
+    .title {
+      font-size: 24px;
+      font-weight: bold;
+      text-align: center;
+      flex-grow: 1;
+      color: #007bff;
+    }
+
+    /* Main Content Styles */
+    .content {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .content h1 {
+      text-align: center;
+      color: #e70000;
+      margin-bottom: 20px;
+    }
+    .content p {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 16px;
+    }
+
+    /* Demand Cards */
+    .demands {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      margin-bottom: 40px;
+    }
+    .demand-card {
+      background-color: #f9f9f9;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 20px;
+      width: 300px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .demand-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    .demand-card h2 {
+      color: #cc444d;
+      margin-bottom: 10px;
+    }
+    .demand-card p {
+      margin-bottom: 15px;
+    }
+    .demand-card button {
+      padding: 10px 15px;
+      background-color: #cc3838;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    .demand-card button:hover {
+      background-color: #5d6063;
+    }
+
+    /* Form Styles (For Custom Demands) */
+    .custom-form {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .custom-form h2 {
+      text-align: center;
+      color: #d5354a;
+      margin-bottom: 20px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+    label {
+      margin-bottom: 5px;
+      font-weight: bold;
+      color: #a92525;
+    }
+    input, select, textarea {
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 16px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+    button {
+      padding: 12px;
+      background-color: #dc3b3b;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    button:hover {
+      background-color: #dd3333;
+    }
+
+    /* Footer Styles (Same as main page) */
+    .footer {
+      text-align: center;
+      padding: 10px;
+      background-color: #ffffff;
+      border-top: 2px solid #ff0008;
+      margin-top: 20px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .header {
+        flex-direction: column;
+        text-align: center;
+      }
+      .header img {
+        max-width: 120px;
+      }
+      .title {
+        font-size: 20px;
+        margin: 10px 0;
+      }
+      .content {
+        margin: 10px;
+        padding: 15px;
+      }
+      .demands {
+        flex-direction: column;
+        align-items: center;
+      }
+      .demand-card {
+        width: 100%;
+        max-width: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Main Content -->
+  <main class="content">
+    <h1>मागणी</h1>
+    <p>खालील सामान्य मागण्या पाहा आणि आपल्या गरजेनुसार अर्ज करा. किंवा खालील फॉर्म वापरून आपली स्वतःची मागणी सबमिट करा.</p>
+    
+    <div class="demands">
+      <!-- Demand 1 -->
+      <div class="demand-card">
+        <h2>पाणी पुरवठा वाढवा</h2>
+        <p>शहरातील पाणी टंचाई दूर करण्यासाठी. लाभार्थी: सर्व नागरिक. आवश्यक: आधार कार्ड आणि घरपट्टी.</p>
+        <button onclick="alert('अर्ज करण्यासाठी संपर्क करा: demands@khargone.gov.in')">अर्ज करा</button>
+      </div>
+      
+      <!-- Demand 2 -->
+      <div class="demand-card">
+        <h2>रस्ता दुरुस्ती</h2>
+        <p>खड्डे भरून रस्ते सुधारण्यासाठी. लाभार्थी: स्थानिक रहिवासी. कार्यालयात अर्ज द्या.</p>
+        <button onclick="alert('अर्ज करण्यासाठी संपर्क करा: demands@khargone.gov.in')">अर्ज करा</button>
+      </div>
+      
+      <!-- Demand 3 -->
+      <div class="demand-card">
+        <h2>वीज सुविधा सुधारणा</h2>
+        <p>नियमित वीज पुरवठा आणि दुरुस्तीसाठी. लाभार्थी: घरगुती वापरकर्ते. ऑनलाइन अर्ज करा.</p>
+        <button onclick="alert('अर्ज करण्यासाठी संपर्क करा: demands@khargone.gov.in')">अर्ज करा</button>
+      </div>
+      
+      <!-- Demand 4 -->
+      <div class="demand-card">
+        <h2>स्वच्छता सेवा वाढवा</h2>
+        <p>कचरा संकलन आणि स्वच्छतेच्या सेवांसाठी. लाभार्थी: सर्व. नोंदणी आवश्यक.</p>
+        <button onclick="alert('अर्ज करण्यासाठी संपर्क करा: demands@khargone.gov.in')">अर्ज करा</button>
+      </div>
+      
+      <!-- Add more demands as needed -->
+    </div>
+    
+    <!-- Custom Demand Form -->
+    <div class="custom-form">
+      <h2>स्वतःची मागणी सबमिट करा</h2>
+      <form action="#" method="post"> <!-- Replace '#' with actual form handler (e.g., PHP script) -->
+        <label for="name">नाव:</label>
+        <input type="text" id="name" name="name" required>
+        
+        <label for="email">ईमेल:</label>
+        <input type="email" id="email" name="email" required>
+        
+        <label for="phone">फोन नंबर:</label>
+        <input type="tel" id="phone" name="phone" required>
+        
+        <label for="demand-type">मागणी प्रकार:</label>
+        <select id="demand-type" name="demand-type" required>
+          <option value="">निवडा</option>
+          <option value="water">पाणी</option>
+          <option value="road">रस्ता</option>
+          <option value="electricity">वीज</option>
+          <option value="sanitation">स्वच्छता</option>
+          <option value="other">इतर</option>
+        </select>
+        
+        <label for="description">मागणी वर्णन:</label>
+        <textarea id="description" name="description" placeholder="आपली मागणी येथे लिहा..." required></textarea>
+        
+        <button type="submit">मागणी सबमिट करा</button>
+
+         <main class="content"><a href="index.html">मुख्य पृष्ठावर परत जा</a></main>
+
+      </form>
+    </div>
+  </main>
+
+
+</body>
+</html>
